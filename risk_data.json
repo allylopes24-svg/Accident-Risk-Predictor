@@ -1,0 +1,352 @@
+{
+    "A & N Islands": {
+        "0-3 hrs. (Night)": 0.16,
+        "3-6 hrs. (Night)": 0.41,
+        "6-9 hrs (Day)": 1.94,
+        "9-12 hrs (Day)": 2.37,
+        "12-15 hrs (Day)": 3.03,
+        "15-18 hrs (Day)": 2.78,
+        "18-21 hrs (Night)": 2.76,
+        "21-24 hrs (Night)": 1.0
+    },
+    "Andhra Pradesh": {
+        "0-3 hrs. (Night)": 241.4,
+        "3-6 hrs. (Night)": 326.6,
+        "6-9 hrs (Day)": 309.67,
+        "9-12 hrs (Day)": 355.88,
+        "12-15 hrs (Day)": 342.86,
+        "15-18 hrs (Day)": 385.67,
+        "18-21 hrs (Night)": 427.89,
+        "21-24 hrs (Night)": 342.72
+    },
+    "Arunachal Pradesh": {
+        "0-3 hrs. (Night)": 0.74,
+        "3-6 hrs. (Night)": 1.13,
+        "6-9 hrs (Day)": 1.84,
+        "9-12 hrs (Day)": 3.09,
+        "12-15 hrs (Day)": 3.03,
+        "15-18 hrs (Day)": 3.47,
+        "18-21 hrs (Night)": 2.51,
+        "21-24 hrs (Night)": 1.11
+    },
+    "Assam": {
+        "0-3 hrs. (Night)": 12.57,
+        "3-6 hrs. (Night)": 16.39,
+        "6-9 hrs (Day)": 47.68,
+        "9-12 hrs (Day)": 66.62,
+        "12-15 hrs (Day)": 55.53,
+        "15-18 hrs (Day)": 56.44,
+        "18-21 hrs (Night)": 34.56,
+        "21-24 hrs (Night)": 18.65
+    },
+    "Bihar": {
+        "0-3 hrs. (Night)": 33.01,
+        "3-6 hrs. (Night)": 53.51,
+        "6-9 hrs (Day)": 67.85,
+        "9-12 hrs (Day)": 73.29,
+        "12-15 hrs (Day)": 68.89,
+        "15-18 hrs (Day)": 69.94,
+        "18-21 hrs (Night)": 57.96,
+        "21-24 hrs (Night)": 38.54
+    },
+    "Chandigarh": {
+        "0-3 hrs. (Night)": 1.86,
+        "3-6 hrs. (Night)": 1.26,
+        "6-9 hrs (Day)": 2.57,
+        "9-12 hrs (Day)": 4.13,
+        "12-15 hrs (Day)": 4.74,
+        "15-18 hrs (Day)": 4.97,
+        "18-21 hrs (Night)": 6.84,
+        "21-24 hrs (Night)": 5.66
+    },
+    "Chhattisgarh": {
+        "0-3 hrs. (Night)": 41.65,
+        "3-6 hrs. (Night)": 55.63,
+        "6-9 hrs (Day)": 75.89,
+        "9-12 hrs (Day)": 95.12,
+        "12-15 hrs (Day)": 88.53,
+        "15-18 hrs (Day)": 87.36,
+        "18-21 hrs (Night)": 83.01,
+        "21-24 hrs (Night)": 61.6
+    },
+    "D & N Haveli": {
+        "0-3 hrs. (Night)": 0.24,
+        "3-6 hrs. (Night)": 0.15,
+        "6-9 hrs (Day)": 0.61,
+        "9-12 hrs (Day)": 0.81,
+        "12-15 hrs (Day)": 0.92,
+        "15-18 hrs (Day)": 1.22,
+        "18-21 hrs (Night)": 1.65,
+        "21-24 hrs (Night)": 0.89
+    },
+    "Daman & Diu": {
+        "0-3 hrs. (Night)": 0.22,
+        "3-6 hrs. (Night)": 0.06,
+        "6-9 hrs (Day)": 0.2,
+        "9-12 hrs (Day)": 0.37,
+        "12-15 hrs (Day)": 0.53,
+        "15-18 hrs (Day)": 0.63,
+        "18-21 hrs (Night)": 0.68,
+        "21-24 hrs (Night)": 0.51
+    },
+    "Delhi (Ut)": {
+        "0-3 hrs. (Night)": 55.99,
+        "3-6 hrs. (Night)": 44.68,
+        "6-9 hrs (Day)": 61.63,
+        "9-12 hrs (Day)": 74.05,
+        "12-15 hrs (Day)": 76.03,
+        "15-18 hrs (Day)": 83.09,
+        "18-21 hrs (Night)": 100.51,
+        "21-24 hrs (Night)": 100.08
+    },
+    "Goa": {
+        "0-3 hrs. (Night)": 11.02,
+        "3-6 hrs. (Night)": 7.78,
+        "6-9 hrs (Day)": 21.42,
+        "9-12 hrs (Day)": 35.47,
+        "12-15 hrs (Day)": 40.38,
+        "15-18 hrs (Day)": 43.39,
+        "18-21 hrs (Night)": 40.95,
+        "21-24 hrs (Night)": 24.12
+    },
+    "Gujarat": {
+        "0-3 hrs. (Night)": 99.01,
+        "3-6 hrs. (Night)": 116.41,
+        "6-9 hrs (Day)": 177.38,
+        "9-12 hrs (Day)": 236.63,
+        "12-15 hrs (Day)": 225.04,
+        "15-18 hrs (Day)": 238.8,
+        "18-21 hrs (Night)": 242.64,
+        "21-24 hrs (Night)": 164.93
+    },
+    "Haryana": {
+        "0-3 hrs. (Night)": 54.77,
+        "3-6 hrs. (Night)": 68.13,
+        "6-9 hrs (Day)": 87.22,
+        "9-12 hrs (Day)": 88.02,
+        "12-15 hrs (Day)": 84.65,
+        "15-18 hrs (Day)": 95.53,
+        "18-21 hrs (Night)": 105.83,
+        "21-24 hrs (Night)": 75.12
+    },
+    "Himachal Pradesh": {
+        "0-3 hrs. (Night)": 8.18,
+        "3-6 hrs. (Night)": 9.28,
+        "6-9 hrs (Day)": 21.69,
+        "9-12 hrs (Day)": 28.39,
+        "12-15 hrs (Day)": 27.89,
+        "15-18 hrs (Day)": 34.4,
+        "18-21 hrs (Night)": 33.89,
+        "21-24 hrs (Night)": 21.71
+    },
+    "Jammu & Kashmir": {
+        "0-3 hrs. (Night)": 19.15,
+        "3-6 hrs. (Night)": 23.01,
+        "6-9 hrs (Day)": 47.58,
+        "9-12 hrs (Day)": 83.04,
+        "12-15 hrs (Day)": 86.17,
+        "15-18 hrs (Day)": 76.75,
+        "18-21 hrs (Night)": 49.56,
+        "21-24 hrs (Night)": 28.64
+    },
+    "Jharkhand": {
+        "0-3 hrs. (Night)": 16.94,
+        "3-6 hrs. (Night)": 23.79,
+        "6-9 hrs (Day)": 34.19,
+        "9-12 hrs (Day)": 35.69,
+        "12-15 hrs (Day)": 33.4,
+        "15-18 hrs (Day)": 35.66,
+        "18-21 hrs (Night)": 29.14,
+        "21-24 hrs (Night)": 22.11
+    },
+    "Karnataka": {
+        "0-3 hrs. (Night)": 212.38,
+        "3-6 hrs. (Night)": 246.0,
+        "6-9 hrs (Day)": 322.12,
+        "9-12 hrs (Day)": 443.62,
+        "12-15 hrs (Day)": 439.64,
+        "15-18 hrs (Day)": 465.39,
+        "18-21 hrs (Night)": 464.48,
+        "21-24 hrs (Night)": 328.67
+    },
+    "Kerala": {
+        "0-3 hrs. (Night)": 64.75,
+        "3-6 hrs. (Night)": 104.41,
+        "6-9 hrs (Day)": 315.72,
+        "9-12 hrs (Day)": 476.2,
+        "12-15 hrs (Day)": 420.25,
+        "15-18 hrs (Day)": 556.81,
+        "18-21 hrs (Night)": 461.99,
+        "21-24 hrs (Night)": 189.34
+    },
+    "Lakshadweep": {
+        "0-3 hrs. (Night)": 0.0,
+        "3-6 hrs. (Night)": 0.0,
+        "6-9 hrs (Day)": 0.0,
+        "9-12 hrs (Day)": 0.01,
+        "12-15 hrs (Day)": 0.01,
+        "15-18 hrs (Day)": 0.0,
+        "18-21 hrs (Night)": 0.02,
+        "21-24 hrs (Night)": 0.01
+    },
+    "Madhya Pradesh": {
+        "0-3 hrs. (Night)": 125.9,
+        "3-6 hrs. (Night)": 144.25,
+        "6-9 hrs (Day)": 252.07,
+        "9-12 hrs (Day)": 336.03,
+        "12-15 hrs (Day)": 322.25,
+        "15-18 hrs (Day)": 314.53,
+        "18-21 hrs (Night)": 285.92,
+        "21-24 hrs (Night)": 188.06
+    },
+    "Maharashtra": {
+        "0-3 hrs. (Night)": 285.62,
+        "3-6 hrs. (Night)": 297.22,
+        "6-9 hrs (Day)": 360.33,
+        "9-12 hrs (Day)": 445.46,
+        "12-15 hrs (Day)": 453.77,
+        "15-18 hrs (Day)": 471.88,
+        "18-21 hrs (Night)": 488.3,
+        "21-24 hrs (Night)": 403.83
+    },
+    "Manipur": {
+        "0-3 hrs. (Night)": 0.86,
+        "3-6 hrs. (Night)": 1.8,
+        "6-9 hrs (Day)": 5.41,
+        "9-12 hrs (Day)": 8.96,
+        "12-15 hrs (Day)": 8.41,
+        "15-18 hrs (Day)": 8.23,
+        "18-21 hrs (Night)": 5.24,
+        "21-24 hrs (Night)": 1.71
+    },
+    "Meghalaya": {
+        "0-3 hrs. (Night)": 1.14,
+        "3-6 hrs. (Night)": 1.54,
+        "6-9 hrs (Day)": 2.34,
+        "9-12 hrs (Day)": 2.93,
+        "12-15 hrs (Day)": 3.02,
+        "15-18 hrs (Day)": 3.14,
+        "18-21 hrs (Night)": 2.81,
+        "21-24 hrs (Night)": 2.39
+    },
+    "Mizoram": {
+        "0-3 hrs. (Night)": 0.37,
+        "3-6 hrs. (Night)": 0.46,
+        "6-9 hrs (Day)": 0.64,
+        "9-12 hrs (Day)": 0.76,
+        "12-15 hrs (Day)": 0.77,
+        "15-18 hrs (Day)": 0.98,
+        "18-21 hrs (Night)": 0.91,
+        "21-24 hrs (Night)": 0.67
+    },
+    "Nagaland": {
+        "0-3 hrs. (Night)": 0.13,
+        "3-6 hrs. (Night)": 0.15,
+        "6-9 hrs (Day)": 0.44,
+        "9-12 hrs (Day)": 0.63,
+        "12-15 hrs (Day)": 0.76,
+        "15-18 hrs (Day)": 0.79,
+        "18-21 hrs (Night)": 0.63,
+        "21-24 hrs (Night)": 0.35
+    },
+    "Odisha": {
+        "0-3 hrs. (Night)": 43.42,
+        "3-6 hrs. (Night)": 64.14,
+        "6-9 hrs (Day)": 73.43,
+        "9-12 hrs (Day)": 90.88,
+        "12-15 hrs (Day)": 72.87,
+        "15-18 hrs (Day)": 88.96,
+        "18-21 hrs (Night)": 82.96,
+        "21-24 hrs (Night)": 59.22
+    },
+    "Puducherry": {
+        "0-3 hrs. (Night)": 2.78,
+        "3-6 hrs. (Night)": 3.68,
+        "6-9 hrs (Day)": 12.65,
+        "9-12 hrs (Day)": 18.08,
+        "12-15 hrs (Day)": 17.12,
+        "15-18 hrs (Day)": 19.16,
+        "18-21 hrs (Night)": 21.39,
+        "21-24 hrs (Night)": 11.03
+    },
+    "Punjab": {
+        "0-3 hrs. (Night)": 16.62,
+        "3-6 hrs. (Night)": 21.79,
+        "6-9 hrs (Day)": 29.69,
+        "9-12 hrs (Day)": 32.98,
+        "12-15 hrs (Day)": 29.47,
+        "15-18 hrs (Day)": 34.4,
+        "18-21 hrs (Night)": 43.09,
+        "21-24 hrs (Night)": 25.85
+    },
+    "Rajasthan": {
+        "0-3 hrs. (Night)": 91.23,
+        "3-6 hrs. (Night)": 126.88,
+        "6-9 hrs (Day)": 201.89,
+        "9-12 hrs (Day)": 250.25,
+        "12-15 hrs (Day)": 251.39,
+        "15-18 hrs (Day)": 278.38,
+        "18-21 hrs (Night)": 262.14,
+        "21-24 hrs (Night)": 155.28
+    },
+    "Sikkim": {
+        "0-3 hrs. (Night)": 0.47,
+        "3-6 hrs. (Night)": 0.82,
+        "6-9 hrs (Day)": 2.19,
+        "9-12 hrs (Day)": 1.9,
+        "12-15 hrs (Day)": 2.65,
+        "15-18 hrs (Day)": 2.29,
+        "18-21 hrs (Night)": 1.96,
+        "21-24 hrs (Night)": 0.93
+    },
+    "Tamil Nadu": {
+        "0-3 hrs. (Night)": 299.62,
+        "3-6 hrs. (Night)": 343.39,
+        "6-9 hrs (Day)": 504.17,
+        "9-12 hrs (Day)": 613.3,
+        "12-15 hrs (Day)": 609.76,
+        "15-18 hrs (Day)": 707.63,
+        "18-21 hrs (Night)": 686.17,
+        "21-24 hrs (Night)": 494.1
+    },
+    "Tripura": {
+        "0-3 hrs. (Night)": 0.59,
+        "3-6 hrs. (Night)": 0.95,
+        "6-9 hrs (Day)": 7.16,
+        "9-12 hrs (Day)": 12.96,
+        "12-15 hrs (Day)": 10.54,
+        "15-18 hrs (Day)": 10.83,
+        "18-21 hrs (Night)": 6.78,
+        "21-24 hrs (Night)": 2.81
+    },
+    "Uttar Pradesh": {
+        "0-3 hrs. (Night)": 126.88,
+        "3-6 hrs. (Night)": 164.2,
+        "6-9 hrs (Day)": 178.02,
+        "9-12 hrs (Day)": 200.06,
+        "12-15 hrs (Day)": 176.4,
+        "15-18 hrs (Day)": 189.48,
+        "18-21 hrs (Night)": 193.74,
+        "21-24 hrs (Night)": 143.14
+    },
+    "Uttarakhand": {
+        "0-3 hrs. (Night)": 3.41,
+        "3-6 hrs. (Night)": 4.84,
+        "6-9 hrs (Day)": 11.73,
+        "9-12 hrs (Day)": 16.03,
+        "12-15 hrs (Day)": 16.33,
+        "15-18 hrs (Day)": 17.08,
+        "18-21 hrs (Night)": 13.69,
+        "21-24 hrs (Night)": 7.8
+    },
+    "West Bengal": {
+        "0-3 hrs. (Night)": 76.85,
+        "3-6 hrs. (Night)": 98.65,
+        "6-9 hrs (Day)": 118.19,
+        "9-12 hrs (Day)": 160.98,
+        "12-15 hrs (Day)": 141.25,
+        "15-18 hrs (Day)": 140.78,
+        "18-21 hrs (Night)": 123.28,
+        "21-24 hrs (Night)": 86.4
+    }
+}
