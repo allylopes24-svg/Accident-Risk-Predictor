@@ -1,0 +1,504 @@
+<!-- for prediction :
+ install flask : pip3 install flask
+ import flask
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <title>India Road Accident Analysis</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap" rel="stylesheet">
+
+
+    <style>
+       body {
+    font-family: 'Times New Roman', sans-serif;
+    margin: 0;
+    text-align: center;
+
+    background-color: #222;
+    background-image: radial-gradient(circle at 1px 1px, #3a3a3a 1px, transparent 0);
+    background-size: 25px 25px;
+
+    color: #e6ded6;
+
+            
+            
+    
+        
+       }
+        /* BIG TITLE */
+        h1 {
+            font-size: 70px;
+            font-weight: 900;
+            font-family: 'Fjalla One', sans-serif;
+            margin: 0;
+            padding: 100px 40px;
+            background: linear-gradient(90deg, #0601005b, #aa413b5f),
+                        url('Screenshot 2026-03-29 at 21.48.51.png');
+            color: white;
+            width: 100%;
+            
+            background-image: url('image.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        
+
+       h3 {
+    font-size: 55px;
+    font-weight: 900;
+    font-family: 'League Spartan', sans-serif;
+    text-shadow: #1b1f23;
+    margin: 0;
+    padding: 40px 20px;
+
+    background: url('image3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #e8e2dc;
+
+    width: 100%;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+
+    border-top: 1px solid rgba(230,222,214,0.15);
+    border-bottom: 1px solid rgba(230,222,214,0.08);
+}
+        h5 {
+    font-size: 55px;
+    font-weight: 900;
+    font-family: 'League Spartan', sans-serif;
+
+    margin: 0;
+    padding: 40px 20px;
+
+    color: #eaf7f6;
+    width: 100%;
+
+    /* glassy grey + turquoise tone */
+    background: linear-gradient(135deg, 
+        rgba(20, 20, 20, 0.95), 
+        rgba(35, 60, 60, 0.9), 
+        rgba(42, 157, 143, 0.85)
+    );
+
+    position: relative;
+    overflow: hidden;
+
+    /* softer, modern shadow */
+    text-shadow: 
+        0 2px 6px rgba(0,0,0,0.8),
+        0 6px 18px rgba(0,0,0,0.6);
+
+    /* subtle turquoise borders */
+    border-top: 2px solid rgba(42, 157, 143, 0.35);
+    border-bottom: 2px solid rgba(42, 157, 143, 0.2);
+
+    animation: lights 5s 750ms linear infinite;
+}
+
+
+        p {
+            font-size: 18px;
+            margin: 10px;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-top: 40px;
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+        }
+        h6 {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    margin-top: 40px;
+
+    color: #2b2b2b; /* better contrast on beige */
+
+    font-family: 'League Spartan', sans-serif;
+
+    /* subtle depth */
+    text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+
+    /* clean underline accent */
+    display: inline-block;
+    padding-bottom: 6px;
+    border-bottom: 2px solid rgba(42, 157, 143, 0.4);
+}
+
+        h4{
+            font-size: 18px;
+            margin: 10px;
+            color: #03a0c3;
+        }
+
+        img {
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        /*adding image hover */
+        /*img:hover {
+            transform: scale(1.05);
+        }*/
+
+        hr {
+            width: 80%;
+            margin: 30px auto;
+        }
+        table, th, td {
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #96D4D4;
+  padding: 15px;
+}
+    </style>
+</head>
+
+<body onload="showPage('home')" >
+    
+    <div class="navbar">
+    <div onclick="showPage('home')"><button class="button-33" role="button">Home</button></div>
+    <div onclick="showPage('1')"><button class="button-33" role="button">Heatmap</button></div>
+    <div onclick="showPage('2')"><button class="button-33" role="button">Prediction</button></div>
+  
+    </div>
+    
+    
+    
+
+
+    <div id="home" class="page">
+        <h1>India Road Accident Analysis</h1>
+
+        <p>Dataset: Road Accidents in India (2001–2014) — Kaggle (manugupta)</p>
+        <p>Analysis & Design: Ally Lopes , Kate Fargose , Alysia Gonsalves</p>
+        <br></br>
+        
+        <div class="chart-nav">
+    <button onclick="goToSection('chart1')" class="button-33" role="button">Top 10 States</button>
+    <button onclick="goToSection('chart2')" class="button-33" role="button">Yearly Accidents</button>
+    <button onclick="goToSection('chart3')" class="button-33" role="button">Accident Seasonality Wheel</button>
+</div>
+    
+        <div class="section-break">
+          <div class="section">
+            <h6 id="chart1">Chart 1 — Top 10 States by Total Accidents</h6>
+            <img align="left" src="output/chart1_top_states.png" width="750" class="chart">
+            
+            
+        <h4 align="right">Percentage Guide</h4>
+        
+        <table align="right">
+            <tr>
+                <th style="color:#1b1f23">&gt;12%    </th>
+                <th style="color:#1b1f23">    Very High</th>
+            </tr>
+            <tr>
+                <th style="color:#1b1f23">8–12%     </th>
+                <th style="color:#1b1f23">    High</th>
+            </tr>
+            <tr>
+                <th style="color:#1b1f23">5–8%     </th>
+                <th style="color:#1b1f23">     Moderate</th>
+            </tr>
+             <tr>
+                <th style="color:#1b1f23">2–5%     </th>
+                <th style="color:#1b1f23">     Low</th>
+            </tr>
+             <tr>
+                <th style="color:#1b1f23">&lt;2%     </th>
+                <th style="color:#1b1f23">     Very Low</th>
+            </tr>
+
+        </table>
+        
+   
+                  <div class="minisection">
+                       <p> Road collisions in Tamil Nadu, a state in South India, 
+                        are among the highest in India.<br> In 2013, the state recorded
+                         <u>15,563</u> fatalities in the <u>14,504</u> recorded collisions, 
+                         <br>the highest for any state in India. </p>
+                         <img src="TNroadaccidents.png" class="img" width="300" height="200" alt="District-wise Road Crashes in Tamil Nadu">
+
+                  </div>
+          </div>
+        </div>
+   
+         <div class="section-break">
+            <div class="section">
+                 <h6 id="chart2">Chart 2 — Total Accidents Per Year</h6>
+                 <img src="output/chart2_accidents_per_year.png" width="750" class="chart">
+            </div>
+         </div>
+
+         <div class="section-break">
+             <div class="section">
+                 <h6 id="chart3">Accident Seasonality Wheel</h6>
+                 <h2 style="color: #2a9d8f;">This chart illustrates the monthly distribution of road accidents </h2>
+                 <h2 style="color: #2a9d8f;">in a circular format, emphasizing seasonal trends.</h2>
+                 <img src="output/chart_season_wheel.png" width="900" > 
+                 
+             </div>
+         </div>
+
+    </div>
+    <!--heat map-->
+    <div id="1" class="page" style="display:none;">
+         <div class="h3">
+             <h3>Seasonal Patterns of Road Accidents <br>
+             Across Indian States</h3>
+             <p>Heatmap showing seasonal variation of road accidents across Indian states.<br>
+              Darker areas indicate higher accident frequency during specific times of the year.<p>
+              <img src="output/chart6_heatmap.png" width="1350" >
+         </div>
+         <div class="sectionb">
+    <h4>Monthly Insights</h4>
+    <p id="highest"></p>
+    <p id="lowest"></p>
+</div>
+    </div>
+    
+    <!-- PREDICTIONN APP -->
+     <div id="2" class="page3" style="display:none;"> <!-- i changed block to none cuz otherwise i was coming to the other page-->
+        
+          <div class="section-break">
+             <div class="section">
+    <h5>Accident Risk Predictor</h5>
+    <br></br>
+    <!-- State -->
+    <h6>Select State:</h6>
+    <select id="state" >
+    <option>Andhra Pradesh</option>
+    <option>Arunachal Pradesh</option>
+    <option>Assam</option>
+    <option>Bihar</option>
+    <option>Chhattisgarh</option>
+    <option>Goa</option>
+    <option>Gujarat</option>
+    <option>Haryana</option>
+    <option>Himachal Pradesh</option>
+    <option>Jharkhand</option>
+    <option>Karnataka</option>
+    <option>Kerala</option>
+    <option>Madhya Pradesh</option>
+    <option>Maharashtra</option>
+    <option>Manipur</option>
+    <option>Meghalaya</option>
+    <option>Mizoram</option>
+    <option>Nagaland</option>
+    <option>Odisha</option>
+    <option>Punjab</option>
+    <option>Rajasthan</option>
+    <option>Sikkim</option>
+    <option>Tamil Nadu</option>
+    <option>Telangana</option>
+    <option>Tripura</option>
+    <option>Uttar Pradesh</option>
+    <option>Uttarakhand</option>
+    <option>West Bengal</option>
+
+    <option>A & N Islands</option>
+    <option>Chandigarh</option>
+    <option>D & N Haveli</option>
+    <option>Daman & Diu</option>
+    <option>Delhi (Ut)</option>
+    <option>Jammu & Kashmir</option>
+    <option>Ladakh</option>
+    <option>Lakshadweep</option>
+    <option>Puducherry</option>
+    </select>
+
+    <br><br>
+
+    <!-- Time -->
+    <h6>Select Time:</h6>
+    <select id="time">
+        <option>0-3 hrs. (Night)</option>
+        <option>3-6 hrs. (Night)</option>
+        <option>6-9 hrs (Day)</option>
+        <option>9-12 hrs (Day)</option>
+        <option>12-15 hrs (Day)</option>
+        <option>15-18 hrs (Day)</option>
+        <option>18-21 hrs (Night)</option>
+        <option>21-24 hrs (Night)</option>
+    </select>
+
+    <br><br>
+
+    <button type="button" class="buttonr" onclick="predict()">CHECK RISK</button>
+
+    
+</div> 
+    <div id="result-box" class="glass-box">
+    <h2 id="result"></h2>
+    
+     <!-- LEGEND TABLE -->
+    <div class="legend-box">
+        <h2>Risk Guide</h2>
+        <table align="center">
+            <tr>
+                <th>Risk %</th>
+                <th>Meaning</th>
+            </tr>
+            <tr>
+                <td style="color:#1b1f23">100%</td>
+                <td style="color:#1b1f23">Average risk</td>
+            </tr>
+            <tr>
+                <td style="color:#1b1f23">&gt;100%</td>
+                <td style="color:#1b1f23">More dangerous</td>
+            </tr>
+            <tr>
+                <td style="color:#1b1f23">&lt;100%</td>
+                <td style="color:#1b1f23">Safer than average</td>
+            </tr>
+        </table>
+        
+    
+    </div>
+</div>
+
+
+<script>
+let riskData = {};
+
+// load JSON dataset
+fetch("output/risk_data.json")
+//converts it into usable data
+    .then(res => res.json())
+    //stores it in a variable for later use
+    .then(data => {
+        riskData = data;
+
+        // populate states dynamically
+        let stateSelect = document.getElementById("state");
+        for (let state in data) {
+            let option = document.createElement("option");
+            option.text = state;
+            stateSelect.add(option);
+        }
+    });
+
+function predict() {
+    
+    document.getElementById("result-box").style.display = "block"; //block is invisible untill button is clicked
+
+    let state = document.getElementById("state").value;
+    let time = document.getElementById("time").value;
+    let result = document.getElementById("result");
+
+    let risk = riskData[state][time];
+
+    let message = "";
+
+    if (risk > 120) {
+        message = "🚨 Extremely High Risk";
+        result.style.color = "#b01111";
+    } else if (risk > 100) {
+        message = "⚠️ High Risk";
+        result.style.color = "#b4451f";
+    } else if (risk > 80) {
+        message = "⚡ Moderate Risk";
+        result.style.color = "#dd9f40";
+    } else {
+        message = "✅ Low Risk";
+        result.style.color = "#62a1db";
+    }
+//to display the output
+    result.innerHTML = `
+        State: <b>${state}</b><br>
+        Time: <b>${time}</b><br>
+        Risk: <b>${risk}%</b><br>
+        ${message}
+        <img src="output/basicgraph.png" width="750" >
+    `;
+    
+    document.getElementById("result").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+});
+    changeBackground(time);
+}
+
+// BACKGROUND CHANGE
+function changeBackground(time) {
+    //searching your webpage for a specific element.
+    let currentPage = document.querySelector(".page3[style*='block']");
+//If no visible page3 is found, STOP the function immediately.
+    if (!currentPage) return;
+
+    if (time.includes("Night")) {
+        currentPage.style.background = "linear-gradient(180deg, #020617,#0a0f2c, #0f172a, #1f3a44 )";
+    } else {
+        currentPage.style.background = "linear-gradient(180deg, #3a6b8a, #6a9bb5, #c4a882, #d4956a)";
+    }
+}
+//scroll function for sections
+function goToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+</script>
+    </div>
+    
+    
+
+
+
+
+<!--------------------------------------------------------->
+
+
+    
+    
+</body>
+
+
+
+<!--------------------------------------------------------->
+
+
+<script>
+function showPage(pageId) {
+    let pages = document.querySelectorAll('.page');
+
+    pages.forEach(page => {
+        page.style.display = 'none';
+    });
+
+    document.getElementById(pageId).style.display = 'block';
+}
+</script>
+
+<script>
+    //fetch makes a request to load a json file 
+fetch("output/month_stats.json")
+  .then(res => res.json())//resolves the response from text to javascript object
+  .then(data => {
+      document.getElementById("highest").innerText =//finds the html element with id "highest"
+          `Month with highest number of Accidents : ${data.highest_month} (${data.highest_value.toLocaleString()})`; //to get the element
+
+      document.getElementById("lowest").innerText =
+          `Month with lowest number of Accidents : ${data.lowest_month} (${data.lowest_value.toLocaleString()})`;
+  });
+</script>
+
+</html>
